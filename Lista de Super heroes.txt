@@ -1,0 +1,10 @@
+Lista de Super heroes
+
+Olá queridos alunos, temos nossa primeira ativdade que engloba os conhecimentos adquiridos em aula.
+Desenvolva uma aplicação WEB que consuma a API
+https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json
+
+Critérios de avaliação:
+- Exibir a lista de todos os super herois, com seus respectivos nomes e imagens.
+- Organização dos elementos com Divs; 
+Entrega individual, via link público do github.
